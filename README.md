@@ -9,7 +9,7 @@ This repo keeps the suite's standalone edition and its prior edition on record. 
 ## Live
 
 [https://next-xus.net/nextxus-tools/](https://next-xus.net/nextxus-tools/) — current home.
-Standalone edition: [https://keywebco.github.io/sovereigntools/](https://keywebco.github.io/sovereigntools/)
+Standalone edition: [https://next-xus.net/sovereigntools/](https://next-xus.net/sovereigntools/)
 
 ## What's inside
 
@@ -18,4 +18,4 @@ Standalone edition: [https://keywebco.github.io/sovereigntools/](https://keywebc
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
